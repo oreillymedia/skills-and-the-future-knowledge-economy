@@ -1,0 +1,105 @@
+# Skills and the Future Knowledge Economy
+
+> A curated list of projects, research, and resources exploring the infrastructure for AI agents, Skills, and the emerging knowledge economy.
+
+Inspired by [Tim O'Reilly's exploration](TBD) of how AI Skills, MCP servers, and agent tools are creating a new software ecosystem where programs are mixtures of natural language and code, and where the runtime is a large language model.
+
+## Contents
+
+- [Skill Marketplaces and Discovery](#skill-marketplaces-and-discovery)
+- [Composability Patterns](#composability-patterns)
+- [Protection Models](#protection-models)
+- [Quality and Evaluation](#quality-and-evaluation)
+- [Attribution and Compensation](#attribution-and-compensation)
+- [Security Models](#security-models)
+- [Contributing](#contributing)
+
+## Skill Marketplaces and Discovery
+
+Infrastructure for agents to find, evaluate, and pay for Skills.
+
+- [Agent Skills](https://agentskills.io/) - Open format for packaging instructions, scripts, and resources that agents can discover and use. Originally developed by Anthropic, now an open standard adopted by Claude Code, Cursor, GitHub, VS Code, and many other agent products. Enables building capabilities once and deploying across multiple platforms.
+- [MCP Server Cards](https://github.com/modelcontextprotocol/modelcontextprotocol/pull/2127) - Metadata and discovery layer for Model Context Protocol servers
+- [Google A2A (Agent-to-Agent) Protocol](https://developers.googleblog.com/en/a2a-a-new-era-of-agent-interoperability/) - Protocol for how agents discover and negotiate with each other
+
+## Composability Patterns
+
+Research and tools exploring how Skills, MCP servers, and agent tools chain together reliably.
+
+*Contributions wanted: Projects working on "small pieces loosely joined" patterns for agent tools, including trust, payment, and quality propagation through chains of Skill invocations.*
+
+## Protection Models
+
+Solutions for sharing workflow intelligence and tacit knowledge without exposing proprietary competitive advantage.
+
+*Contributions wanted: Projects exploring server-side execution layers, public interfaces for Skills, or novel DRM-like solutions adapted for agent-readable context.*
+
+## Quality and Evaluation
+
+Testing frameworks and quality signals for Skills and agent tools.
+
+*Contributions wanted: Projects building testing infrastructure for non-deterministic, context-dependent Skills; quality verification systems; or CI/CD pipelines adapted for LLM-based software.*
+
+## Attribution and Compensation
+
+Economic infrastructure enabling knowledge creators to be compensated for the value their Skills generate.
+
+*Contributions wanted: Projects working on the "circulatory system" of the AI economy, provenance tracking, micropayments for Skill usage, or mechanisms for value distribution to domain experts.*
+
+## Security Models
+
+Research and tools addressing prompt injection, tool poisoning, data exfiltration, and other security risks in agent systems.
+
+*Contributions wanted: Projects developing security models for composable, agent-discovered Skills; authentication and authorization frameworks; or sandboxing approaches for agent tool execution.*
+
+- [Simon Willison on MCP Security Risks](https://simonw.substack.com/p/model-context-protocol-has-prompt) - Analysis of tool poisoning and prompt injection risks in Model Context Protocol
+
+## Contributing
+
+This is a community-driven resource. Contributions are welcome and encouraged!
+
+### How to Contribute
+
+1. **Fork this repository**
+2. **Add your project or resource** to the appropriate category
+3. **Submit a pull request**
+
+### Contribution Guidelines
+
+- **Relevance**: Projects should relate to the infrastructure, economics, or governance of AI agents, Skills, MCP servers, or agent tools
+- **Active**: Prefer projects that are actively maintained or research that is current
+- **Description**: Include a brief, clear description of what the project does
+- **Format**: Follow the existing format: `[Project Name](URL) - Brief description`
+- **Quality**: Focus on projects that represent meaningful contributions to the ecosystem
+
+### Suggesting New Categories
+
+If you believe an important category is missing, open an issue to discuss it before submitting a PR.
+
+### What to Contribute
+
+We're particularly interested in:
+- Tools and frameworks for building Skills or MCP servers
+- Research papers on agent coordination, tool use, or AI economics
+- Open standards or protocols for agent interoperability
+- Case studies of Skills or agent systems in production
+- Economic models for knowledge sharing in AI systems
+- Security frameworks and threat models for agent systems
+
+## Background
+
+This list emerged from Tim O'Reilly's observation that we're in the early stages of a new software ecosystem where:
+- Programs are mixtures of natural language context and deterministic code
+- The runtime is a large language model
+- Users are AI agents as much as humans
+- Tacit knowledge becomes executable and tradeable
+
+The infrastructure for this ecosystem—discovery mechanisms, protection models, security frameworks, and economic plumbing—is still being built. This list aims to track that work.
+
+## License
+
+[![CC0](https://mirrors.creativecommons.org/presskit/buttons/88x31/svg/cc-zero.svg)](https://creativecommons.org/publicdomain/zero/1.0/)
+
+To the extent possible under law, the contributors have waived all copyright and related or neighboring rights to this work.
+
+This project uses the [MIT License](LICENSE) for any original content.
