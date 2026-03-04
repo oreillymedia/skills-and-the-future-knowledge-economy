@@ -2,7 +2,7 @@
 
 > A curated list of projects, research, and resources exploring the infrastructure for AI agents, Skills, and the emerging knowledge economy.
 
-Inspired by [Tim O'Reilly's exploration](TBD) of how AI Skills, MCP servers, and agent tools are creating a new software ecosystem where programs are mixtures of natural language and code, and where the runtime is a large language model.
+Inspired by [Tim O'Reilly's exploration](https://www.oreilly.com/radar/betting-against-the-bitter-lesson/) of how AI Skills, MCP servers, and agent tools are creating a new software ecosystem where programs are mixtures of natural language and code, and where the runtime is a large language model.
 
 ## Contents
 
@@ -21,6 +21,8 @@ Infrastructure for agents to find, evaluate, and pay for Skills.
 - [Agent Skills](https://agentskills.io/) - Open format for packaging instructions, scripts, and resources that agents can discover and use. Originally developed by Anthropic, now an open standard adopted by Claude Code, Cursor, GitHub, VS Code, and many other agent products. Enables building capabilities once and deploying across multiple platforms.
 - [MCP Server Cards](https://github.com/modelcontextprotocol/modelcontextprotocol/pull/2127) - Metadata and discovery layer for Model Context Protocol servers
 - [Google A2A (Agent-to-Agent) Protocol](https://developers.googleblog.com/en/a2a-a-new-era-of-agent-interoperability/) - Protocol for how agents discover and negotiate with each other
+- [Skills Over MCP Interest Group](https://github.com/modelcontextprotocol/experimental-ext-skills) - MCP community effort exploring how agent skills can be discovered and consumed through MCP primitives, including experimental findings and open standards proposals
+- [Cloudflare Agent Skills Discovery RFC](https://github.com/cloudflare/agent-skills-discovery-rfc) - Domain-level skill discovery using `/.well-known/skills/` with integrity verification and progressive disclosure
 
 ## Composability Patterns
 
@@ -39,6 +41,8 @@ Solutions for sharing workflow intelligence and tacit knowledge without exposing
 Testing frameworks and quality signals for Skills and agent tools.
 
 *Contributions wanted: Projects building testing infrastructure for non-deterministic, context-dependent Skills; quality verification systems; or CI/CD pipelines adapted for LLM-based software.*
+
+- [Skilljack Evals](https://github.com/olaservo/skilljack-evals) - CLI for evaluating Agent Skills support across models and agent SDKs, measuring discoverability, instruction adherence, and output quality. Runs standalone or as a GitHub Action.
 
 ## Attribution and Compensation
 
