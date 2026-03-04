@@ -30,20 +30,11 @@ Infrastructure for agents to find, evaluate, and pay for Skills.
 
 Research and tools exploring how Skills, MCP servers, and agent tools chain together reliably.
 
-- [McpGraph](https://github.com/TeamSparkAI/mcpGraph) - Complex skill for orchestrating directed graphs of MCP tool calls, demonstrating multi-server composition patterns
-- [FastMCP 3.0 Skills](https://gofastmcp.com/servers/providers/skills) - Native skills provider for FastMCP with pull-based resource update model
-- [NimbleBrain skill:// Resources](https://github.com/NimbleBrainInc) - Colocates skills as `skill://` resources on the server itself, enabling atomic versioning and installless availability
-- [mcp-execution](https://github.com/bug-ops/mcp-execution) - Compiles MCP servers into skill packages for composable deployment
-
 *Contributions wanted: Projects working on trust, payment, and quality propagation through chains of Skill invocations.*
 
 ## Protection Models
 
 Solutions for sharing workflow intelligence and tacit knowledge without exposing proprietary competitive advantage.
-
-- [Skilljack MCP](https://github.com/olaservo/skilljack-mcp) - Dynamic skill loading via MCP tools, resources, and prompts with runtime updates, enabling server-side skill management
-- [skillsdotnet](https://github.com/PederHP/skillsdotnet) - Exploratory C# implementation compatible with FastMCP 3.0, includes interactive console chat client and sample server
-- [AWS MCP Server](https://docs.aws.amazon.com/aws-mcp/latest/userguide/understanding-mcp-server-tools.html) - Separates agent SOPs (skill-like guidance) from tool execution via `retrieve_agent_sop` + `call_aws` pattern
 
 *Contributions wanted: Projects exploring server-side execution layers, public interfaces for Skills, or novel DRM-like solutions adapted for agent-readable context.*
 
@@ -52,7 +43,6 @@ Solutions for sharing workflow intelligence and tacit knowledge without exposing
 Testing frameworks and quality signals for Skills and agent tools.
 
 - [Skilljack Evals](https://github.com/olaservo/skilljack-evals) - CLI for evaluating Agent Skills support across models and agent SDKs, measuring discoverability, instruction adherence, and output quality. Runs standalone or as a GitHub Action.
-- [PydanticAI Skills](https://github.com/pydantic/pydantic-ai/pull/3780) - Agent skills with tools-based approach, contributing to testing patterns for skill reliability
 
 *Contributions wanted: Projects building quality verification systems, CI/CD pipelines adapted for LLM-based software, or benchmarks for Skill adherence across models.*
 
