@@ -2,7 +2,7 @@
 
 > A curated list of projects, research, and resources exploring the infrastructure for AI agents, Skills, and the emerging knowledge economy.
 
-Inspired by [Tim O'Reilly's exploration](TBD) of how AI Skills, MCP servers, and agent tools are creating a new software ecosystem where programs are mixtures of natural language and code, and where the runtime is a large language model.
+Inspired by [Tim O'Reilly's exploration](https://www.oreilly.com/radar/betting-against-the-bitter-lesson/) of how AI Skills, MCP servers, and agent tools are creating a new software ecosystem where programs are mixtures of natural language and code, and where the runtime is a large language model.
 
 ## Contents
 
@@ -21,16 +21,29 @@ Infrastructure for agents to find, evaluate, and pay for Skills.
 - [Agent Skills](https://agentskills.io/) - Open format for packaging instructions, scripts, and resources that agents can discover and use. Originally developed by Anthropic, now an open standard adopted by Claude Code, Cursor, GitHub, VS Code, and many other agent products. Enables building capabilities once and deploying across multiple platforms.
 - [MCP Server Cards](https://github.com/modelcontextprotocol/modelcontextprotocol/pull/2127) - Metadata and discovery layer for Model Context Protocol servers
 - [Google A2A (Agent-to-Agent) Protocol](https://developers.googleblog.com/en/a2a-a-new-era-of-agent-interoperability/) - Protocol for how agents discover and negotiate with each other
+- [Skills Over MCP Interest Group](https://github.com/modelcontextprotocol/experimental-ext-skills) - MCP community effort exploring how agent skills can be discovered and consumed through MCP primitives, including experimental findings and open standards proposals
+- [Cloudflare Agent Skills Discovery RFC](https://github.com/cloudflare/agent-skills-discovery-rfc) - Domain-level skill discovery using `/.well-known/skills/` with integrity verification and progressive disclosure
+- [NimbleBrain Registry](https://registry.nimbletools.ai/) - Skills registry with metadata support for discovery and distribution
+- [Kiro Powers Directory](https://github.com/kirodotdev/powers/) - Plugin directory bundling skills with MCP servers
 
 ## Composability Patterns
 
 Research and tools exploring how Skills, MCP servers, and agent tools chain together reliably.
 
-*Contributions wanted: Projects working on "small pieces loosely joined" patterns for agent tools, including trust, payment, and quality propagation through chains of Skill invocations.*
+- [McpGraph](https://github.com/TeamSparkAI/mcpGraph) - Complex skill for orchestrating directed graphs of MCP tool calls, demonstrating multi-server composition patterns
+- [FastMCP 3.0 Skills](https://gofastmcp.com/servers/providers/skills) - Native skills provider for FastMCP with pull-based resource update model
+- [NimbleBrain skill:// Resources](https://github.com/NimbleBrainInc) - Colocates skills as `skill://` resources on the server itself, enabling atomic versioning and installless availability
+- [mcp-execution](https://github.com/bug-ops/mcp-execution) - Compiles MCP servers into skill packages for composable deployment
+
+*Contributions wanted: Projects working on trust, payment, and quality propagation through chains of Skill invocations.*
 
 ## Protection Models
 
 Solutions for sharing workflow intelligence and tacit knowledge without exposing proprietary competitive advantage.
+
+- [Skilljack MCP](https://github.com/olaservo/skilljack-mcp) - Dynamic skill loading via MCP tools, resources, and prompts with runtime updates, enabling server-side skill management
+- [skillsdotnet](https://github.com/PederHP/skillsdotnet) - Exploratory C# implementation compatible with FastMCP 3.0, includes interactive console chat client and sample server
+- [AWS MCP Server](https://docs.aws.amazon.com/aws-mcp/latest/userguide/understanding-mcp-server-tools.html) - Separates agent SOPs (skill-like guidance) from tool execution via `retrieve_agent_sop` + `call_aws` pattern
 
 *Contributions wanted: Projects exploring server-side execution layers, public interfaces for Skills, or novel DRM-like solutions adapted for agent-readable context.*
 
@@ -38,7 +51,10 @@ Solutions for sharing workflow intelligence and tacit knowledge without exposing
 
 Testing frameworks and quality signals for Skills and agent tools.
 
-*Contributions wanted: Projects building testing infrastructure for non-deterministic, context-dependent Skills; quality verification systems; or CI/CD pipelines adapted for LLM-based software.*
+- [Skilljack Evals](https://github.com/olaservo/skilljack-evals) - CLI for evaluating Agent Skills support across models and agent SDKs, measuring discoverability, instruction adherence, and output quality. Runs standalone or as a GitHub Action.
+- [PydanticAI Skills](https://github.com/pydantic/pydantic-ai/pull/3780) - Agent skills with tools-based approach, contributing to testing patterns for skill reliability
+
+*Contributions wanted: Projects building quality verification systems, CI/CD pipelines adapted for LLM-based software, or benchmarks for Skill adherence across models.*
 
 ## Attribution and Compensation
 
@@ -50,9 +66,9 @@ Economic infrastructure enabling knowledge creators to be compensated for the va
 
 Research and tools addressing prompt injection, tool poisoning, data exfiltration, and other security risks in agent systems.
 
-*Contributions wanted: Projects developing security models for composable, agent-discovered Skills; authentication and authorization frameworks; or sandboxing approaches for agent tool execution.*
-
 - [Simon Willison on MCP Security Risks](https://simonw.substack.com/p/model-context-protocol-has-prompt) - Analysis of tool poisoning and prompt injection risks in Model Context Protocol
+
+*Contributions wanted: Projects developing security models for composable, agent-discovered Skills; authentication and authorization frameworks; or sandboxing approaches for agent tool execution.*
 
 ## Contributing
 
