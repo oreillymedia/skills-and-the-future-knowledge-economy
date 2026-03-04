@@ -23,14 +23,12 @@ Infrastructure for agents to find, evaluate, and pay for Skills.
 - [Google A2A (Agent-to-Agent) Protocol](https://developers.googleblog.com/en/a2a-a-new-era-of-agent-interoperability/) - Protocol for how agents discover and negotiate with each other
 - [Skills Over MCP Interest Group](https://github.com/modelcontextprotocol/experimental-ext-skills) - MCP community effort exploring how agent skills can be discovered and consumed through MCP primitives, including experimental findings and open standards proposals
 - [Cloudflare Agent Skills Discovery RFC](https://github.com/cloudflare/agent-skills-discovery-rfc) - Domain-level skill discovery using `/.well-known/skills/` with integrity verification and progressive disclosure
-- [NimbleBrain Registry](https://registry.nimbletools.ai/) - Skills registry with metadata support for discovery and distribution
-- [Kiro Powers Directory](https://github.com/kirodotdev/powers/) - Plugin directory bundling skills with MCP servers
 
 ## Composability Patterns
 
 Research and tools exploring how Skills, MCP servers, and agent tools chain together reliably.
 
-*Contributions wanted: Projects working on trust, payment, and quality propagation through chains of Skill invocations.*
+*Contributions wanted: Projects working on "small pieces loosely joined" patterns for agent tools, including trust, payment, and quality propagation through chains of Skill invocations.*
 
 ## Protection Models
 
@@ -42,9 +40,9 @@ Solutions for sharing workflow intelligence and tacit knowledge without exposing
 
 Testing frameworks and quality signals for Skills and agent tools.
 
-- [Skilljack Evals](https://github.com/olaservo/skilljack-evals) - CLI for evaluating Agent Skills support across models and agent SDKs, measuring discoverability, instruction adherence, and output quality. Runs standalone or as a GitHub Action.
+*Contributions wanted: Projects building testing infrastructure for non-deterministic, context-dependent Skills; quality verification systems; or CI/CD pipelines adapted for LLM-based software.*
 
-*Contributions wanted: Projects building quality verification systems, CI/CD pipelines adapted for LLM-based software, or benchmarks for Skill adherence across models.*
+- [Skilljack Evals](https://github.com/olaservo/skilljack-evals) - CLI for evaluating Agent Skills support across models and agent SDKs, measuring discoverability, instruction adherence, and output quality. Runs standalone or as a GitHub Action.
 
 ## Attribution and Compensation
 
@@ -56,9 +54,9 @@ Economic infrastructure enabling knowledge creators to be compensated for the va
 
 Research and tools addressing prompt injection, tool poisoning, data exfiltration, and other security risks in agent systems.
 
-- [Simon Willison on MCP Security Risks](https://simonw.substack.com/p/model-context-protocol-has-prompt) - Analysis of tool poisoning and prompt injection risks in Model Context Protocol
-
 *Contributions wanted: Projects developing security models for composable, agent-discovered Skills; authentication and authorization frameworks; or sandboxing approaches for agent tool execution.*
+
+- [Simon Willison on MCP Security Risks](https://simonw.substack.com/p/model-context-protocol-has-prompt) - Analysis of tool poisoning and prompt injection risks in Model Context Protocol
 
 ## Contributing
 
